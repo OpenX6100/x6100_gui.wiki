@@ -225,3 +225,7 @@ Settings allows to setup next parameters:
 * Freq acceleration
 * Color theme
 * Transverter parameters
+
+## <a id="ft8" />FT8 application
+
+TBD
