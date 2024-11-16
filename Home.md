@@ -7,13 +7,13 @@ This software is covered by a beerware license. There is no warranty that this e
 _Many thanks for KD1XI Greg Majewski, R1CBU Oleg Belousov and Crazycats100 for creating materials for this guide._
 
 
-## <a id="top-controls" />Top Controls:
+## <a id="top-controls" />Top Controls
 The buttons on the top of X6100 operate in almost the same way as described in the OEM manual. Please consult the OEM manual for their function.
 Differences:
 * **SSB** button short press toggles upper and lower sideband (**USB** <-> **LSB** and **USB-D** <-> **LSB-D**)
 * **SSB** button long press toggles digital mode (**USB** <-> **USB-D** and **LSB** <-> **LSB-D**)
 
-## <a id="front-controls" />Front controls:
+## <a id="front-controls" />Front controls
 The features of the R1CBU software are controlled by a menu system. The menu system is control by the upper rotary encoder labeled VOL SQL RFG, the lower rotary encoder labeled MFK, the six (6) buttons between the two (2) encoders and five (5) buttons on the bottom of the unit. With version 0.27, the buttons labeled DFL does not provide any menus.
 
 Both encoders (**VOL** and **MFK**) have 2 modes: _select_ and _edit_. Short press on encoder is used to change mode.
