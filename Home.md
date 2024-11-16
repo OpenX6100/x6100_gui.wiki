@@ -6,17 +6,6 @@ This software is covered by a beerware license. There is no warranty that this e
 
 _Many thanks for KD1XI Greg Majewski, R1CBU Oleg Belousov and Crazycats100 for creating materials for this guide._
 
-## Contents
-* [[Top Controls|top-controls]]
-* [[Front controls|front-controls]]
-* [[Left Buttons|left-buttons]]
-   * [[GEN Button Menus|gen-menus]]
-   * [[APP Button|app-btn]]
-   * [[KEY Button|key-btn]]
-   * [[MSG Button|msg-btn]]
-   * [[DFN (Digital Noise Filtering) Button|dnf-btn]]
-* [[Hand mic buttons|hand-btns]]
-* [[Settings|settings]]
 
 ## <a id="top-controls" />Top Controls:
 The buttons on the top of X6100 operate in almost the same way as described in the OEM manual. Please consult the OEM manual for their function.
