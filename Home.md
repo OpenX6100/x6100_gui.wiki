@@ -6,7 +6,7 @@ This software is covered by a beerware license. There is no warranty that this e
 
 _Many thanks for KD1XI Greg Majewski, R1CBU Oleg Belousov and Crazycats100 for creating materials for this guide._
 
-
+* [Installation](Installation)
 * [Controls](Controls)
 * [Settings](Settings)
 * [FT8 application](FT8)

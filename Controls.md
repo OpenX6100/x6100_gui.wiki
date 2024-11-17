@@ -122,7 +122,7 @@ WiFi/BT provides control of these functions: (use MFK encoder to select wifi SSI
 * Delete network
 
 Status, IP address and Gateway info are displayed after successful wifi connection.
-Time synchronization occurs with NTP.
+Time synchronization occurs with NTP in a few seconds after each time you connect network. Corresponding message will appear after success synchronization.
 
 ### KEY Button
 
