@@ -10,3 +10,4 @@ _Many thanks for KD1XI Greg Majewski, R1CBU Oleg Belousov and Crazycats100 for c
 * [Controls](Controls)
 * [Settings](Settings)
 * [FT8 application](FT8)
+* [Web server](webserver)
